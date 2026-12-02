@@ -3,10 +3,10 @@
 Summary:	Check and create SIGNATURE files for CPAN distributions
 Name:		perl-%{modname}
 Version:	0.96
-Release:	1
+Release:	2
 License:	Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{modname}
+Url:		https://metacpan.org/release/Module-Signature
 Source0:	http://www.cpan.org/modules/by-module/Module/Module-Signature-%{version}.tar.gz
 BuildArch:	noarch
 BuildRequires:	make
